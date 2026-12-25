@@ -1,0 +1,13 @@
+University marks used to identify educational affiliations. The marks belong to their respective institutions.
+
+University of Liverpool
+https://www.liverpool.ac.uk/rb/assets/apple-touch-icon.png
+
+University of Liverpool (dark mode)
+https://www.xjtlu.edu.cn/wp-content/uploads/2024/01/university_of_liverpool_logo.svg
+
+University of Nottingham
+https://www.nottingham.ac.uk/etc.clientlibs/uon/clientlibs/clientlib-v2/resources/images/UoN-Logo-Dark.svg
+
+Zhengzhou University of Aeronautics
+https://zh.wikipedia.org/wiki/File:Zhengzhou_University_of_Aeronautics_seal.svg
