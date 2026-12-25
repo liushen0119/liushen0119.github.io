@@ -45,7 +45,7 @@ strong,h3{color:var(--ink)}
 .supervisors dt{width:100%;font-size:14px;color:var(--muted)}
 .supervisors dd{white-space:nowrap;margin:0;color:var(--ink);font-weight:600}
 .supervisors dd span{font-weight:400;color:var(--muted)}
-#about p,.paper h3,.authors,.venue{text-align:justify;text-align-last:start;hyphens:auto}
+#about p,#news p,.paper h3,.authors,.venue{text-align:justify;text-align-last:start;hyphens:auto}
 .invitation{margin-top:14px}
 .invitation a{hyphens:none;overflow-wrap:anywhere}
 .school{display:grid;grid-template-columns:78px 1fr auto;gap:24px;align-items:center;color:var(--muted);padding:21px 0;line-height:1.5}
