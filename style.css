@@ -45,7 +45,20 @@ strong,h3{color:var(--ink)}
 .supervisors dt{width:100%;font-size:14px;color:var(--muted)}
 .supervisors dd{white-space:nowrap;margin:0;color:var(--ink);font-weight:600}
 .supervisors dd span{font-weight:400;color:var(--muted)}
-#about p,#news p,.paper h3,.authors,.venue{text-align:justify;text-align-last:start;hyphens:auto}
+#about p,.paper h3,.authors,.venue{text-align:justify;text-align-last:start;hyphens:auto}
+#news{container-type:inline-size}
+#news p{font-size:16px;text-align:justify;text-align-last:justify;text-wrap:balance}
+#news strong{display:inline-block;text-align-last:start;white-space:nowrap}
+#news strong::after{content:" —";font-weight:400;color:var(--text)}
+@container (width < 774px){
+#news p{display:flex;justify-content:space-between;gap:12px}
+#news strong::after{content:none}
+#news p span{max-width:23em}
+}
+@container (width < 480px){
+#news p{display:block}
+#news p span{display:block;max-width:none;font-size:clamp(15px,4.56cqi,17px)}
+}
 .invitation{margin-top:14px}
 .invitation a{hyphens:none;overflow-wrap:anywhere}
 .school{display:grid;grid-template-columns:78px 1fr auto;gap:24px;align-items:center;color:var(--muted);padding:21px 0;line-height:1.5}
